@@ -1,221 +1,158 @@
 
-<section id="eat-your-seoul-info">
-  <style>
-    @import url('https://fonts.googleapis.com/css2?family=Abel&display=swap');
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EAT YOUR SEOUL - Project Info</title>
 
-    #eat-your-seoul-info {
-      font-family: 'Abel', sans-serif;
-      color: #ffffff;
-      background: transparent;
-      width: 100%;
-      box-sizing: border-box;
-      padding: 35px 0 55px;
-    }
+<link href="https://fonts.googleapis.com/css2?family=Abel&display=swap" rel="stylesheet">
 
-    #eat-your-seoul-info * {
-      box-sizing: border-box;
-    }
+<style>
+* {
+  box-sizing: border-box;
+}
 
-    #eat-your-seoul-info .section-divider {
-      display: flex;
-      align-items: center;
-      gap: 18px;
-      margin-bottom: 35px;
-    }
+body {
+  margin: 0;
+  padding: 30px 0;
+  background: transparent;
+  font-family: 'Abel', sans-serif;
+  color: #ffffff;
+}
 
-    #eat-your-seoul-info .section-divider::before,
-    #eat-your-seoul-info .section-divider::after {
-      content: "";
-      flex: 1;
-      height: 1px;
-      background: rgba(255,255,255,0.18);
-    }
+.project-info {
+  width: 100%;
+}
 
-    #eat-your-seoul-info .section-divider span {
-      color: #1de9b6;
-      font-size: 13px;
-      letter-spacing: 3px;
-      white-space: nowrap;
-    }
+.section-title {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 28px;
+}
 
-    #eat-your-seoul-info .info-container {
-      background: #2a1a2e;
-      border: 1px solid rgba(255,255,255,0.12);
-      border-radius: 12px;
-      padding: 38px 40px;
-    }
+.section-title::before,
+.section-title::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: rgba(255,255,255,0.18);
+}
 
-    #eat-your-seoul-info .project-heading {
-      margin-bottom: 30px;
-    }
+.section-title span {
+  color: #1de9b6;
+  font-size: 13px;
+  letter-spacing: 3px;
+  white-space: nowrap;
+}
 
-    #eat-your-seoul-info .project-label {
-      color: #1de9b6;
-      font-size: 12px;
-      letter-spacing: 3px;
-      margin-bottom: 12px;
-    }
+.info-card {
+  background: #2a1a2e;
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 12px;
+  padding: 15px 30px;
+}
 
-    #eat-your-seoul-info .project-title {
-      font-size: clamp(30px, 5vw, 46px);
-      font-weight: 400;
-      letter-spacing: 1px;
-      line-height: 1.1;
-      margin: 0;
-      color: #ffffff;
-    }
+.info-row {
+  display: grid;
+  grid-template-columns: 30% 70%;
+  align-items: center;
+  min-height: 64px;
+  border-bottom: 1px solid rgba(255,255,255,0.10);
+}
 
-    #eat-your-seoul-info .project-subtitle {
-      color: #9a8aa0;
-      font-size: 16px;
-      margin-top: 12px;
-      letter-spacing: 1px;
-    }
+.info-row:last-child {
+  border-bottom: none;
+}
 
-    #eat-your-seoul-info .info-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      border-top: 1px solid rgba(255,255,255,0.12);
-      border-left: 1px solid rgba(255,255,255,0.12);
-    }
+.info-label {
+  color: #9a8aa0;
+  font-size: 13px;
+  letter-spacing: 2px;
+}
 
-    #eat-your-seoul-info .info-item {
-      padding: 23px 20px;
-      border-right: 1px solid rgba(255,255,255,0.12);
-      border-bottom: 1px solid rgba(255,255,255,0.12);
-      min-height: 95px;
-    }
+.info-value {
+  color: #ffffff;
+  font-size: 17px;
+  letter-spacing: 0.5px;
+}
 
-    #eat-your-seoul-info .info-label {
-      color: #9a8aa0;
-      font-size: 12px;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-      margin-bottom: 11px;
-    }
+.info-value.highlight {
+  color: #1de9b6;
+}
 
-    #eat-your-seoul-info .info-value {
-      color: #ffffff;
-      font-size: 17px;
-      letter-spacing: 0.5px;
-      line-height: 1.4;
-    }
+@media (max-width: 600px) {
+  body {
+    padding: 20px 0;
+  }
 
-    #eat-your-seoul-info .info-value.accent {
-      color: #1de9b6;
-    }
+  .info-card {
+    padding: 10px 18px;
+  }
 
-    #eat-your-seoul-info .creative-scope {
-      margin-top: 28px;
-    }
+  .info-row {
+    grid-template-columns: 32% 68%;
+    min-height: 60px;
+  }
 
-    #eat-your-seoul-info .scope-label {
-      color: #9a8aa0;
-      font-size: 12px;
-      letter-spacing: 2px;
-      margin-bottom: 14px;
-    }
+  .info-label {
+    font-size: 12px;
+    letter-spacing: 1px;
+  }
 
-    #eat-your-seoul-info .role-list {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 9px;
-    }
+  .info-value {
+    font-size: 15px;
+  }
+}
+</style>
+</head>
 
-    #eat-your-seoul-info .role-tag {
-      border: 1px solid rgba(29,233,182,0.35);
-      color: #1de9b6;
-      border-radius: 30px;
-      padding: 9px 16px;
-      font-size: 14px;
-      letter-spacing: 0.5px;
-    }
+<body>
+<section class="project-info">
 
-    @media (max-width: 600px) {
-      #eat-your-seoul-info {
-        padding: 25px 0 40px;
-      }
-
-      #eat-your-seoul-info .info-container {
-        padding: 27px 20px;
-      }
-
-      #eat-your-seoul-info .info-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-
-      #eat-your-seoul-info .info-item {
-        padding: 19px 13px;
-        min-height: 85px;
-      }
-
-      #eat-your-seoul-info .info-value {
-        font-size: 15px;
-      }
-
-      #eat-your-seoul-info .project-title {
-        font-size: 34px;
-      }
-    }
-  </style>
-
-  <div class="section-divider">
+  <div class="section-title">
     <span>PROJECT INFO</span>
   </div>
 
-  <div class="info-container">
+  <div class="info-card">
 
-    <div class="project-heading">
-      <div class="project-label">29 SECOND FILM FESTIVAL · 2026</div>
-      <h2 class="project-title">EAT YOUR SEOUL</h2>
-      <div class="project-subtitle">
-        A Night in Seoul · Fantasy Comedy
-      </div>
+    <div class="info-row">
+      <div class="info-label">Project</div>
+      <div class="info-value highlight">EAT YOUR SEOUL</div>
     </div>
 
-    <div class="info-grid">
-
-      <div class="info-item">
-        <div class="info-label">Format</div>
-        <div class="info-value accent">29-Second Film</div>
-      </div>
-
-      <div class="info-item">
-        <div class="info-label">Year</div>
-        <div class="info-value">2026</div>
-      </div>
-
-      <div class="info-item">
-        <div class="info-label">Festival</div>
-        <div class="info-value">29초영화제</div>
-      </div>
-
-      <div class="info-item">
-        <div class="info-label">Theme</div>
-        <div class="info-value">A Night in Seoul</div>
-      </div>
-
-      <div class="info-item">
-        <div class="info-label">Genre</div>
-        <div class="info-value">Fantasy / Comedy</div>
-      </div>
-
-      <div class="info-item">
-        <div class="info-label">Runtime</div>
-        <div class="info-value accent">00:29</div>
-      </div>
-
+    <div class="info-row">
+      <div class="info-label">Format</div>
+      <div class="info-value">29-Second Film</div>
     </div>
 
-    <div class="creative-scope">
-      <div class="scope-label">CREATIVE SCOPE</div>
-      <div class="role-list">
-        <span class="role-tag">Direction</span>
-        <span class="role-tag">AI-assisted Filmmaking</span>
-        <span class="role-tag">Creative Production</span>
-        <span class="role-tag">Editing</span>
-      </div>
+    <div class="info-row">
+      <div class="info-label">Year</div>
+      <div class="info-value">2026.11</div>
+    </div>
+
+    <div class="info-row">
+      <div class="info-label">Festival</div>
+      <div class="info-value">29초영화제</div>
+    </div>
+
+    <div class="info-row">
+      <div class="info-label">Theme</div>
+      <div class="info-value">서울의 밤 (A Night in Seoul)</div>
+    </div>
+
+    <div class="info-row">
+      <div class="info-label">Genre</div>
+      <div class="info-value">Fantasy Comedy</div>
+    </div>
+
+    <div class="info-row">
+      <div class="info-label">Role</div>
+      <div class="info-value">Director</div>
     </div>
 
   </div>
 </section>
+</body>
+</html>
