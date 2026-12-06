@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Making of a Character</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Abel&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --card: #2a1a2e;
+      --mint: #1de9b6;
+      --muted: #9a8aa0;
+      --text: #f5eff6;
+      --line: rgba(245, 239, 246, 0.14);
+      --soft: rgba(255, 255, 255, 0.035);
+    }
+
+    * { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      background: transparent;
+      color: var(--text);
+      font-family: "Abel", sans-serif;
+    }
+
+    .character-section {
+      width: 100%;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: clamp(24px, 5vw, 58px) clamp(16px, 4vw, 42px);
+    }
+
+    .section-heading {
+      margin-bottom: 27px;
+    }
+
+    .eyebrow {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      margin-bottom: 13px;
+      color: var(--mint);
+      font-size: 12px;
+      letter-spacing: 0.19em;
+      text-transform: uppercase;
+    }
+
+    .eyebrow::before {
+      content: "";
+      display: inline-block;
+      width: 27px;
+      height: 1px;
+      background: var(--mint);
+      opacity: 0.8;
+    }
+
+    h1 {
+      margin: 0;
+      color: var(--text);
+      font-size: clamp(27px, 5vw, 46px);
+      line-height: 1.08;
+      font-weight: 400;
+      letter-spacing: 0.035em;
+      text-transform: uppercase;
+    }
+
+    .heading-rule {
+      width: 100%;
+      height: 1px;
+      margin-top: 23px;
+      background: var(--line);
+    }
+
+    .info-card {
+      display: grid;
+      grid-template-columns: minmax(0, 1.55fr) minmax(190px, 0.75fr);
+      gap: clamp(24px, 5vw, 58px);
+      align-items: stretch;
+      padding: clamp(23px, 4vw, 38px);
+      background: var(--card);
+      border: 1px solid rgba(245, 239, 246, 0.13);
+      border-radius: 13px;
+    }
+
+    .copy-block {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .step-label {
+      margin: 0 0 12px;
+      color: var(--mint);
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+    }
+
+    h2 {
+      margin: 0 0 15px;
+      color: var(--text);
+      font-size: clamp(21px, 3vw, 28px);
+      line-height: 1.2;
+      font-weight: 400;
+      letter-spacing: 0.025em;
+    }
+
+    .description {
+      max-width: 650px;
+      margin: 0;
+      color: #c8bdca;
+      font-size: clamp(15px, 1.6vw, 17px);
+      line-height: 1.75;
+      letter-spacing: 0.015em;
+    }
+
+    .tool-block {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding-left: clamp(20px, 3vw, 36px);
+      border-left: 1px solid var(--line);
+    }
+
+    .tool-label {
+      margin: 0 0 12px;
+      color: var(--muted);
+      font-size: 11px;
+      letter-spacing: 0.19em;
+      text-transform: uppercase;
+    }
+
+    .tool-name {
+      margin: 0;
+      color: var(--text);
+      font-size: clamp(16px, 2vw, 19px);
+      line-height: 1.4;
+      letter-spacing: 0.045em;
+    }
+
+    .tool-accent {
+      width: 30px;
+      height: 2px;
+      margin-top: 17px;
+      background: var(--mint);
+    }
+
+    @media (max-width: 640px) {
+      .character-section { padding: 28px 16px; }
+      .section-heading { margin-bottom: 20px; }
+      .info-card {
+        grid-template-columns: 1fr;
+        gap: 23px;
+        padding: 23px 21px;
+      }
+      .tool-block {
+        padding: 19px 0 0;
+        border-left: 0;
+        border-top: 1px solid var(--line);
+      }
+      .tool-accent { margin-top: 12px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="character-section">
+    <header class="section-heading">
+      <div class="eyebrow">01 / Character Development</div>
+      <h1>The Making of a Character</h1>
+      <div class="heading-rule"></div>
+    </header>
+
+    <section class="info-card" aria-label="AI character development process">
+      <div class="copy-block">
+        <p class="step-label">Character Building</p>
+        <h2>Building My AI Identity</h2>
+        <p class="description">
+          Using my own facial references, I created a consistent AI character
+          that preserves my identity across multiple angles. This became the
+          foundation for reimagining myself as a 90s drama protagonist.
+        </p>
+      </div>
+
+      <aside class="tool-block">
+        <p class="tool-label">AI Tool</p>
+        <p class="tool-name">HIGGSFIELD<br>SOUL 2.0</p>
+        <span class="tool-accent" aria-hidden="true"></span>
+      </aside>
+    </section>
+  </main>
+</body>
+</html>
