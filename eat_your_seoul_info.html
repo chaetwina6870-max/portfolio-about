@@ -4,203 +4,155 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>EAT YOUR SEOUL | Project Info</title>
+<title>EAT YOUR SEOUL - Project Info</title>
+
 <link href="https://fonts.googleapis.com/css2?family=Abel&display=swap" rel="stylesheet">
 
 <style>
-* { box-sizing: border-box; }
+* {
+  box-sizing: border-box;
+}
 
 body {
   margin: 0;
-  padding: 35px 0 45px;
+  padding: 30px 0;
   background: transparent;
-  color: #fff;
   font-family: 'Abel', sans-serif;
+  color: #ffffff;
 }
 
-#project-info { width: 100%; }
+.project-info {
+  width: 100%;
+}
 
-.divider {
+.section-title {
   display: flex;
   align-items: center;
   gap: 18px;
-  margin-bottom: 35px;
+  margin-bottom: 28px;
 }
 
-.divider::before,
-.divider::after {
+.section-title::before,
+.section-title::after {
   content: "";
   flex: 1;
   height: 1px;
-  background: rgba(255,255,255,.18);
+  background: rgba(255,255,255,0.18);
 }
 
-.divider span {
+.section-title span {
   color: #1de9b6;
   font-size: 13px;
   letter-spacing: 3px;
   white-space: nowrap;
 }
 
-.card {
+.info-card {
   background: #2a1a2e;
-  border: 1px solid rgba(255,255,255,.12);
+  border: 1px solid rgba(255,255,255,0.12);
   border-radius: 12px;
-  padding: 38px 40px;
+  padding: 15px 30px;
 }
 
-.project-label {
-  color: #1de9b6;
-  font-size: 12px;
-  letter-spacing: 3px;
-  margin-bottom: 12px;
-}
-
-.project-title {
-  margin: 0;
-  font-size: clamp(30px,5vw,46px);
-  font-weight: 400;
-  letter-spacing: 1px;
-  line-height: 1.1;
-}
-
-.project-subtitle {
-  color: #9a8aa0;
-  font-size: 16px;
-  letter-spacing: 1px;
-  margin-top: 12px;
-  margin-bottom: 30px;
-}
-
-.info-grid {
+.info-row {
   display: grid;
-  grid-template-columns: repeat(3,1fr);
-  border-top: 1px solid rgba(255,255,255,.12);
-  border-left: 1px solid rgba(255,255,255,.12);
+  grid-template-columns: 30% 70%;
+  align-items: center;
+  min-height: 64px;
+  border-bottom: 1px solid rgba(255,255,255,0.10);
 }
 
-.info-item {
-  padding: 23px 20px;
-  min-height: 95px;
-  border-right: 1px solid rgba(255,255,255,.12);
-  border-bottom: 1px solid rgba(255,255,255,.12);
+.info-row:last-child {
+  border-bottom: none;
 }
 
 .info-label {
   color: #9a8aa0;
-  font-size: 12px;
+  font-size: 13px;
   letter-spacing: 2px;
-  margin-bottom: 11px;
-  text-transform: uppercase;
 }
 
 .info-value {
-  color: #fff;
+  color: #ffffff;
   font-size: 17px;
-  letter-spacing: .5px;
-  line-height: 1.4;
+  letter-spacing: 0.5px;
 }
 
-.accent { color: #1de9b6; }
-
-.creative-scope { margin-top: 28px; }
-
-.scope-label {
-  color: #9a8aa0;
-  font-size: 12px;
-  letter-spacing: 2px;
-  margin-bottom: 14px;
-}
-
-.role-list {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 9px;
-}
-
-.role-tag {
-  border: 1px solid rgba(29,233,182,.35);
+.info-value.highlight {
   color: #1de9b6;
-  border-radius: 30px;
-  padding: 9px 16px;
-  font-size: 14px;
 }
 
-@media(max-width:600px) {
-  body { padding: 25px 0 35px; }
-  .card { padding: 27px 20px; }
-  .info-grid { grid-template-columns: repeat(2,1fr); }
-  .info-item { padding: 19px 13px; min-height: 85px; }
-  .info-value { font-size: 15px; }
-  .project-title { font-size: 34px; }
+@media (max-width: 600px) {
+  body {
+    padding: 20px 0;
+  }
+
+  .info-card {
+    padding: 10px 18px;
+  }
+
+  .info-row {
+    grid-template-columns: 32% 68%;
+    min-height: 60px;
+  }
+
+  .info-label {
+    font-size: 12px;
+    letter-spacing: 1px;
+  }
+
+  .info-value {
+    font-size: 15px;
+  }
 }
 </style>
 </head>
 
 <body>
-<div id="project-info">
+<section class="project-info">
 
-  <div class="divider">
+  <div class="section-title">
     <span>PROJECT INFO</span>
   </div>
 
-  <div class="card">
+  <div class="info-card">
 
-    <div class="project-label">
-      29 SECOND FILM FESTIVAL · 2026
+    <div class="info-row">
+      <div class="info-label">Project</div>
+      <div class="info-value highlight">EAT YOUR SEOUL</div>
     </div>
 
-    <h1 class="project-title">EAT YOUR SEOUL</h1>
-
-    <div class="project-subtitle">
-      A Night in Seoul · Fantasy Comedy
+    <div class="info-row">
+      <div class="info-label">Format</div>
+      <div class="info-value">29-Second Film</div>
     </div>
 
-    <div class="info-grid">
-
-      <div class="info-item">
-        <div class="info-label">Format</div>
-        <div class="info-value accent">29-Second Film</div>
-      </div>
-
-      <div class="info-item">
-        <div class="info-label">Year</div>
-        <div class="info-value">2026</div>
-      </div>
-
-      <div class="info-item">
-        <div class="info-label">Festival</div>
-        <div class="info-value">29초영화제</div>
-      </div>
-
-      <div class="info-item">
-        <div class="info-label">Theme</div>
-        <div class="info-value">A Night in Seoul</div>
-      </div>
-
-      <div class="info-item">
-        <div class="info-label">Genre</div>
-        <div class="info-value">Fantasy / Comedy</div>
-      </div>
-
-      <div class="info-item">
-        <div class="info-label">Runtime</div>
-        <div class="info-value accent">00:29</div>
-      </div>
-
+    <div class="info-row">
+      <div class="info-label">Year</div>
+      <div class="info-value">2026.11</div>
     </div>
 
-    <div class="creative-scope">
-      <div class="scope-label">CREATIVE SCOPE</div>
-      <div class="role-list">
-        <span class="role-tag">Direction</span>
-        <span class="role-tag">AI-assisted Filmmaking</span>
-        <span class="role-tag">Creative Production</span>
-        <span class="role-tag">Editing</span>
-      </div>
+    <div class="info-row">
+      <div class="info-label">Festival</div>
+      <div class="info-value">29초영화제</div>
+    </div>
+
+    <div class="info-row">
+      <div class="info-label">Theme</div>
+      <div class="info-value">서울의 밤 (A Night in Seoul)</div>
+    </div>
+
+    <div class="info-row">
+      <div class="info-label">Genre</div>
+      <div class="info-value">Fantasy Comedy</div>
+    </div>
+
+    <div class="info-row">
+      <div class="info-label">Role</div>
+      <div class="info-value">Director</div>
     </div>
 
   </div>
-</div>
+</section>
 </body>
 </html>
